@@ -39,7 +39,7 @@ In this project, I used **Gemini** as the Large Language Model to:
 ## Project Structure
 ├── data/
 
-│   └── hospital.csv              
+├── hospital.csv              
 
 ├── Task1_Sentiment.ipynb         
 
